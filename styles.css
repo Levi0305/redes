@@ -1,0 +1,144 @@
+:root {
+  --bg-dark: #09090b;
+  --bg-elevated: #121215;
+  --amber-glow: rgba(250, 204, 21, 0.09);
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(250, 204, 21, 0.16);
+  --text-main: #f9fafb;
+  --text-muted: #a1a1aa;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100dvh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(circle at 50% 18%, var(--amber-glow), transparent 55%),
+    linear-gradient(180deg, var(--bg-dark), var(--bg-elevated));
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 32px);
+}
+
+.container {
+  width: 100%;
+  max-width: clamp(320px, 92vw, 460px);
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: clamp(24px, 5vw, 38px) clamp(18px, 4vw, 28px);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.hero {
+  width: 100%;
+  margin-bottom: -10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-logo {
+  width: 100%;
+  max-width: clamp(260px, 92%, 410px);
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transform: scale(1.12);
+  transform-origin: center;
+  filter: contrast(1.08);
+  mix-blend-mode: screen;
+}
+
+h1 {
+  font-size: clamp(1.3rem, 4vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.bio {
+  font-size: clamp(0.88rem, 2.5vw, 0.98rem);
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: clamp(48px, 7vh, 56px);
+  padding: 12px 20px;
+  border-radius: 999px;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: clamp(0.92rem, 2.5vw, 1.02rem);
+  letter-spacing: 0.03em;
+  transition: transform 0.15s ease, filter 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-icon {
+  position: absolute;
+  left: 18px;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  filter: brightness(1.08);
+  border-color: rgba(255, 255, 255, 0.75);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
+/* Colores respectivos por red social */
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25d366, #16a34a);
+}
+
+.btn-instagram {
+  background: linear-gradient(135deg, #f58529, #dd2a7b 55%, #8134af);
+}
+
+.btn-tiktok {
+  background: linear-gradient(135deg, #18181b, #09090b);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-facebook {
+  background: linear-gradient(135deg, #1877f2, #1d4ed8);
+}
+
+.footer {
+  margin-top: 24px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
